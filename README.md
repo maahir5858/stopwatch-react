@@ -3,7 +3,6 @@
 ## 🗣️ About
 
 This project is a React.js–based Stopwatch application that allows users to start, pause, reset, and track elapsed time accurately. The application updates dynamically in real time as the stopwatch runs, providing a smooth and responsive user experience without requiring a page refresh.
-The application is built using React’s component-based architecture and hooks, making it efficient, easy to maintain, and scalable.
 
 ## 🛠️ Technologies Used
 
