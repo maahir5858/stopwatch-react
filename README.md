@@ -19,6 +19,7 @@ The application is built using React’s component-based architecture and hooks,
 
 ## 📱 Project Preview
 
+https://github.com/user-attachments/assets/73efbba4-2c68-4e68-8379-1f47b9e2d734
 
 ## 🚀 Getting Started
 
