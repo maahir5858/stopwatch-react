@@ -26,6 +26,6 @@ To run this project locally:
 
 ```bash
 $ git clone https://github.com/maahir5858/stopwatch-react.git
-$ cd ../to-do-list
+$ cd ../stopwatch
 $ npm install / yarn
 $ npm start / yarn start
